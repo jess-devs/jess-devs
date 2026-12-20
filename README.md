@@ -11,14 +11,14 @@
 <p align="center">
   <a href="https://github.com/jess-devs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=jess-devs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=ededed&text_color=cfcfcf&icon_color=8f8f8f&ring_color=ededed">
-      <img align="top" width="475" alt="GitHub stats for jess-devs" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jess-devs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=1a1a1a&text_color=3f3f3f&icon_color=6e6e6e&ring_color=1a1a1a">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=jess-devs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=ededed&text_color=cfcfcf&icon_color=8f8f8f&ring_color=ededed">
+      <img align="top" width="475" alt="GitHub stats for jess-devs" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jess-devs&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=1a1a1a&text_color=3f3f3f&icon_color=6e6e6e&ring_color=1a1a1a">
     </picture>
   </a>
   <a href="https://github.com/jess-devs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jess-devs&layout=compact&langs_count=8&hide_border=true&hide_title=true&bg_color=00000000&title_color=ededed&text_color=cfcfcf">
-      <img align="top" width="336" alt="Most used languages of jess-devs" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jess-devs&layout=compact&langs_count=8&hide_border=true&hide_title=true&bg_color=00000000&title_color=1a1a1a&text_color=3f3f3f">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jess-devs&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=ededed&text_color=cfcfcf">
+      <img align="top" width="336" alt="Most used languages of jess-devs" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jess-devs&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=1a1a1a&text_color=3f3f3f">
     </picture>
   </a>
 </p>
@@ -27,6 +27,6 @@
 
 ---
 
-Clean code · Solid principles · Design patterns
+Clean code - Solid principles - Design patterns
 
 </div>
