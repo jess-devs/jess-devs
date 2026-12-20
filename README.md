@@ -2,25 +2,9 @@
 
 # Jesús Jara S.
 
-**Software Engineering Student**
+### GitHub Stats
 
 ![GitHub followers](https://img.shields.io/github/followers/jess-devs?style=social) ![GitHub User's stars](https://img.shields.io/github/stars/jess-devs?style=social) 
-
-Clean code · Solid principles · Design patterns
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000)](https://jess-devs.github.io)
-
-</div>
-
----
-
-### About
-
-I care about clean code, SOLID principles, and design patterns. Always learning, always building, always shipping. Currently focused on backend development with Java and C#/.NET, while exploring frontend and system design.
-
----
-
-### GitHub Stats
 
 <p align="center">
   <a href="https://github.com/jess-devs">
@@ -31,8 +15,10 @@ I care about clean code, SOLID principles, and design patterns. Always learning,
   </a>
 </p>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000)](https://jess-devs.github.io)
+
 ---
 
-<div align="center">
-  <sub>Built with discipline. Shipped with care.</sub>
+Clean code · Solid principles · Design patterns
+
 </div>
