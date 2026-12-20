@@ -1,7 +1,5 @@
 <div align="center">
-
-# Jesús Jara S.
-
+  
 ### GitHub Stats
 
 ![GitHub followers](https://img.shields.io/github/followers/jess-devs?style=social) ![GitHub User's stars](https://img.shields.io/github/stars/jess-devs?style=social) 
